@@ -18,5 +18,6 @@
 
 5.3 Interaction between subsystem
 
-<img width="1256" height="445" alt="Screenshot 2026-03-13 004139" src="https://github.com/user-attachments/assets/7549850b-e73f-446c-88cd-42dafcfaf79f" />
+<img width="726" height="466" alt="Screenshot 2026-03-13 004445" src="https://github.com/user-attachments/assets/8c54f4ce-9f34-48c7-872f-2fd946f40d83" />
+
 
