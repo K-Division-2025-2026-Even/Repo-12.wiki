@@ -2,7 +2,7 @@
 <img width="1006" height="580" alt="Screenshot 2026-03-16 230817" src="https://github.com/user-attachments/assets/21f9d4f0-009d-44e1-bfde-95f405a78bb7" />
 
 2.2 Function tree
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5e6fd760-fd2b-4887-82fc-e7a6019eb60f" />
+<img width="1085" height="615" alt="Screenshot 2026-03-16 231029" src="https://github.com/user-attachments/assets/b3604a78-305e-427f-9038-7e56bf3d58f9" />
 
 
 2.3 Sub System Identified
