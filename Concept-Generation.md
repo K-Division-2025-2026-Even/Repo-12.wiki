@@ -1,5 +1,5 @@
 2.1 Establishing Functions
-<img width="1009" height="545" alt="Screenshot 2026-03-13 001743" src="https://github.com/user-attachments/assets/927b03f7-900f-4a5b-bb1f-bfc772c73287" />
+<img width="1006" height="580" alt="Screenshot 2026-03-16 230817" src="https://github.com/user-attachments/assets/21f9d4f0-009d-44e1-bfde-95f405a78bb7" />
 
 2.2 Function tree
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5e6fd760-fd2b-4887-82fc-e7a6019eb60f" />
