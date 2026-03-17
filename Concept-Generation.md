@@ -18,6 +18,9 @@
 | 13 | Allow 360° rotation | Design rotational mechanism |
 | 14 | Ensure safe operation | Implement safety features |
 | 15 | Fit within compact machine size (1.5 cubic feet) | Optimize mechanical structure size |
+
+
+
 2.2 Function tree
 ![WhatsApp Image 2026-03-17 at 10 45 09 PM](https://github.com/user-attachments/assets/6c310244-3424-4751-a5f6-1d09b3874a83)
 
