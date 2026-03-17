@@ -1,7 +1,16 @@
-5 PUGH CHART
+# Task 2: Pugh Chart - Concept Evaluation
 
-<img width="1081" height="263" alt="Screenshot 2026-03-16 232013" src="https://github.com/user-attachments/assets/a69bf3a5-7867-4451-8d4e-a4437997d839" />
 
+| Design Objectives | Weights | Design 1 (Datum) | Design 2 | Design 3 | Design 4 | Design 5 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Safety | 9 | Datum | 1 | 1 | 0 | 1 |
+| Ease of use | 7 | Datum | 1 | 0 | 1 | 1 |
+| Portability | 5 | Datum | -1 | 0 | 2 | 0 |
+| Use of standard | 6 | Datum | 1 | 0 | 1 | 1 |
+| Cost | 5 | Datum | -1 | 1 | -1 | 0 |
+| **Score (+)** | | **0** | **22** | **14** | **23** | **23** |
+| **Score (-)** | | **0** | **10** | **0** | **5** | **0** |
+| **Total** | | **0** | **12** | **14** | **18** | **23** |
   
 
 
