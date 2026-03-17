@@ -58,5 +58,16 @@
 
 5.3 Interaction between subsystem
 
-<img width="1203" height="594" alt="Screenshot 2026-03-16 232108" src="https://github.com/user-attachments/assets/71086351-3b53-46b3-a611-d90112884214" />
+---
+
+# 📋 ✅ Table Format (Clean GitHub View)
+
+```markdown id="table002"
+### Subsystem Interaction Table
+
+| From / To | Subsystem 1 (Handle) | Subsystem 2 (Transport) | Subsystem 3 (Control) |
+|----------|----------------------|--------------------------|------------------------|
+| **Subsystem 1** | - | Spatial ✅ Data ✅ Material ✅ | Spatial ❌ Data ✅ Material ❌ |
+| **Subsystem 2** | Spatial ✅ Data ✅ Material ✅ | - | Spatial ❌ Data ✅ Material ❌ |
+| **Subsystem 3** | Spatial ❌ Data ✅ Material ❌ | Spatial ❌ Data ✅ Material ❌ | - |
 
