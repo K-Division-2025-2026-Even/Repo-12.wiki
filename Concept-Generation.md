@@ -54,3 +54,31 @@
 
 2.5.5 Concept 5
 ![WhatsApp Image 2026-03-12 at 10 46 18 PM](https://github.com/user-attachments/assets/5086f4b1-681e-4af3-8ca5-bb91f251378c)
+```mermaid
+graph TD
+
+A[Material Handling System]
+
+A --> B[Handle Material]
+A --> C[Transport Material]
+A --> D[Control / Monitoring]
+
+%% Handle Material
+B --> B1[Sense Material]
+B --> B2[Hold Material]
+B --> B3[Grip Material]
+B --> B4[Not Squash Material]
+B --> B5[Move Material]
+B --> B6[Place Material]
+
+%% Transport Material
+C --> C1[Arrest Material]
+C --> C2[Move Material to Another Place]
+
+%% Control / Monitoring
+D --> D1[Start Machine]
+D --> D2[Process Completion]
+D --> D3[Stop Machine]
+D --> D4[Speed Control]
+D --> D5[Motor Current Monitoring]
+D --> D6[Direction Control]
