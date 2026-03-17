@@ -38,7 +38,70 @@
 <img width="1658" height="265" alt="Screenshot 2026-03-13 002522" src="https://github.com/user-attachments/assets/dfaf703b-fa50-4246-8c16-eb8062c1c4be" />
 
 2.5 Concept Generation
-<img width="1707" height="260" alt="Screenshot 2026-03-17 090440" src="https://github.com/user-attachments/assets/0dea9028-822f-42fe-a086-81df78176df4" />
+---
+
+# 📊 ✅ Concept Design Table Diagram Code
+
+```markdown
+```mermaid
+graph LR
+
+T[Transportation]
+L[Loading]
+P[Power Supply]
+C[Control System]
+M[Monitoring]
+S[Safety]
+SC[Speed Control]
+D[Drive Mechanism]
+
+T --> T1[Belt Conveyor]
+T --> T2[Roller Conveyor]
+T --> T3[Chain Conveyor]
+T --> T4[AGV]
+T --> T5[Belt Conveyor]
+
+L --> L1[Forklift]
+L --> L2[Robotic Arm]
+L --> L3[Pneumatic Pusher]
+L --> L4[Robotic Arm]
+L --> L5[Robotic Arm]
+
+P --> P1[AC Motor]
+P --> P2[DC Geared Motor]
+P --> P3[Battery]
+P --> P4[Battery]
+P --> P5[Hydraulic Power]
+
+C --> C1[PLC]
+C --> C2[Microcontroller]
+C --> C3[Relay Logic]
+C --> C4[Manual + Controller]
+C --> C5[Microcontroller]
+
+M --> M1[IR Sensor]
+M --> M2[Proximity Sensor]
+M --> M3[Load Cell]
+M --> M4[IR Sensor]
+M --> M5[Limit Switch]
+
+S --> S1[Emergency Stop]
+S --> S2[Overload Protection]
+S --> S3[Safety Guard]
+S --> S4[Alarm]
+S --> S5[Emergency Stop]
+
+SC --> SC1[VFD]
+SC --> SC2[DC Speed Control]
+SC --> SC3[Stepper Controller]
+SC --> SC4[PWM]
+SC --> SC5[PWM]
+
+D --> D1[Electric Motor]
+D --> D2[Chain Drive]
+D --> D3[Gear Drive]
+D --> D4[DC Geared Motor]
+D --> D5[Gear Drive]
 
 2.5.1 Concept 1
 ![WhatsApp Image 2026-03-12 at 10 33 38 PM](https://github.com/user-attachments/assets/0ce9f43e-4909-4c1e-b151-be4667c11e64)
