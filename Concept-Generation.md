@@ -1,14 +1,34 @@
 2.1 Establishing Functions
-<img width="1006" height="580" alt="Screenshot 2026-03-16 230817" src="https://github.com/user-attachments/assets/21f9d4f0-009d-44e1-bfde-95f405a78bb7" />
+## Functions from User vs Designer Perspective
 
+| SL NO. | Functions from User Perspective | Functions from Designer Perspective |
+|--------|--------------------------------|------------------------------------|
+| 1 | Reduce manual labour | Design automated handling mechanism |
+| 2 | Move materials from one place to another | Design transportation system |
+| 3 | Place materials at exact location | Develop accurate positioning mechanism |
+| 4 | Increase productivity | Optimize system efficiency |
+| 5 | Handle cubical boxes | Design box handling / gripping mechanism |
+| 6 | Enable smooth workflow | Design continuous conveyor mechanism |
+| 7 | Reduce material damage | Provide cushioning and stable transport |
+| 8 | Support loading and unloading | Design loading / unloading mechanism |
+| 9 | Operate automatically | Implement automation control system |
+| 10 | Work during power failure | Provide battery backup system |
+| 11 | Allow horizontal material movement | Design horizontal conveyor movement |
+| 12 | Provide precise picking and placing | Implement precise control and sensors |
+| 13 | Allow 360° rotation | Design rotational mechanism |
+| 14 | Ensure safe operation | Implement safety features |
+| 15 | Fit within compact machine size (1.5 cubic feet) | Optimize mechanical structure size |
 2.2 Function tree
 <img width="1085" height="615" alt="Screenshot 2026-03-16 231029" src="https://github.com/user-attachments/assets/b3604a78-305e-427f-9038-7e56bf3d58f9" />
 
 
-2.3 Sub System Identified
-    1.Handle material
-    2.Transport unit
-    3.Control / monitoring unit
+## 2.3 Sub System Identified
+
+| SL NO. | Sub System | Description |
+|--------|------------|-------------|
+| 1 | Material Handling Unit | Handles gripping and holding of materials using gripper/robotic arm |
+| 2 | Transport Unit | Moves materials from one place to another using conveyor or mechanism |
+| 3 | Control / Monitoring Unit | Controls and monitors system using sensors, microcontroller, or PLC |
 
 2.4 Establishing Means-Morphological Chart
 <img width="1658" height="586" alt="Screenshot 2026-03-13 002449" src="https://github.com/user-attachments/assets/f4346e57-cbc0-4012-8e72-a492c016c7ae" />
