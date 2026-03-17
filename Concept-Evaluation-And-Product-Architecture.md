@@ -58,39 +58,4 @@
 
 5.3 Interaction between subsystem
 
-```mermaid
-graph TD
-
-A[Material Handling System]
-
-A --> S1[Subsystem 1: Handle Material]
-A --> S2[Subsystem 2: Transport Unit]
-A --> S3[Subsystem 3: Control / Monitoring Unit]
-
-%% Interactions from Subsystem 1
-S1 -->|Spatial: YES| S2
-S1 -->|Data: YES| S2
-S1 -->|Material: YES| S2
-
-S1 -->|Spatial: NO| S3
-S1 -->|Data: YES| S3
-S1 -->|Material: NO| S3
-
-%% Interactions from Subsystem 2
-S2 -->|Spatial: YES| S1
-S2 -->|Data: YES| S1
-S2 -->|Material: YES| S1
-
-S2 -->|Spatial: NO| S3
-S2 -->|Data: YES| S3
-S2 -->|Material: NO| S3
-
-%% Interactions from Subsystem 3
-S3 -->|Spatial: NO| S1
-S3 -->|Data: YES| S1
-S3 -->|Material: NO| S1
-
-S3 -->|Spatial: NO| S2
-S3 -->|Data: YES| S2
-S3 -->|Material: NO| S2
-
+<img width="1203" height="594" alt="Screenshot 2026-03-16 232108" src="https://github.com/user-attachments/assets/4efe8656-9655-43d3-9f34-8c178fc36b04" />
