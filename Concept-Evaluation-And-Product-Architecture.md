@@ -53,7 +53,7 @@
 
 5.2 Function Clustering
 
-<img width="871" height="596" alt="Screenshot 2026-03-16 232052" src="https://github.com/user-attachments/assets/6b607f47-30d1-460c-8354-2471f41178f1" />
+![WhatsApp Image 2026-03-17 at 10 48 32 PM](https://github.com/user-attachments/assets/baec8834-c785-4568-b2f3-695d91005e1d)
 
 
 5.3 Interaction between subsystem
