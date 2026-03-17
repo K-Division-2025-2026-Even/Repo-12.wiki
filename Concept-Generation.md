@@ -15,6 +15,8 @@
 <img width="1658" height="265" alt="Screenshot 2026-03-13 002522" src="https://github.com/user-attachments/assets/dfaf703b-fa50-4246-8c16-eb8062c1c4be" />
 
 2.5 Concept Generation
+<img width="1707" height="260" alt="Screenshot 2026-03-17 090440" src="https://github.com/user-attachments/assets/0dea9028-822f-42fe-a086-81df78176df4" />
+
 2.5.1 Concept 1
 ![WhatsApp Image 2026-03-12 at 10 33 38 PM](https://github.com/user-attachments/assets/0ce9f43e-4909-4c1e-b151-be4667c11e64)
 
