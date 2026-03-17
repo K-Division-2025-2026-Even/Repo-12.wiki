@@ -58,16 +58,39 @@
 
 5.3 Interaction between subsystem
 
----
+```mermaid
+graph TD
 
-# 📋 ✅ Table Format (Clean GitHub View)
+A[Material Handling System]
 
-```markdown id="table002"
-### Subsystem Interaction Table
+A --> S1[Subsystem 1: Handle Material]
+A --> S2[Subsystem 2: Transport Unit]
+A --> S3[Subsystem 3: Control / Monitoring Unit]
 
-| From / To | Subsystem 1 (Handle) | Subsystem 2 (Transport) | Subsystem 3 (Control) |
-|----------|----------------------|--------------------------|------------------------|
-| **Subsystem 1** | - | Spatial ✅ Data ✅ Material ✅ | Spatial ❌ Data ✅ Material ❌ |
-| **Subsystem 2** | Spatial ✅ Data ✅ Material ✅ | - | Spatial ❌ Data ✅ Material ❌ |
-| **Subsystem 3** | Spatial ❌ Data ✅ Material ❌ | Spatial ❌ Data ✅ Material ❌ | - |
+%% Interactions from Subsystem 1
+S1 -->|Spatial: YES| S2
+S1 -->|Data: YES| S2
+S1 -->|Material: YES| S2
+
+S1 -->|Spatial: NO| S3
+S1 -->|Data: YES| S3
+S1 -->|Material: NO| S3
+
+%% Interactions from Subsystem 2
+S2 -->|Spatial: YES| S1
+S2 -->|Data: YES| S1
+S2 -->|Material: YES| S1
+
+S2 -->|Spatial: NO| S3
+S2 -->|Data: YES| S3
+S2 -->|Material: NO| S3
+
+%% Interactions from Subsystem 3
+S3 -->|Spatial: NO| S1
+S3 -->|Data: YES| S1
+S3 -->|Material: NO| S1
+
+S3 -->|Spatial: NO| S2
+S3 -->|Data: YES| S2
+S3 -->|Material: NO| S2
 
