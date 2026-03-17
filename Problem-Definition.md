@@ -24,6 +24,50 @@ NEED STATEMENT - MATERIAL HANDLING MACHINE
 | 19 | How much rotation does robotic arm operate? | 360° rotation | Function |
 
 Problem Definition
-<img width="1330" height="379" alt="Screenshot 2026-03-16 232231" src="https://github.com/user-attachments/assets/417c0340-8c52-45bb-9f50-693ab439bb7a" />
-<img width="1380" height="460" alt="Screenshot 2026-03-16 232244" src="https://github.com/user-attachments/assets/ff759cee-7037-4414-b364-b8dca56f39d7" />
-<img width="1374" height="536" alt="Screenshot 2026-03-16 232257" src="https://github.com/user-attachments/assets/8198443b-b736-4352-8f3d-a0296d23d1fc" />
+## Identifying Client's Objectives
+
+| SL NO. | Objectives |
+|--------|-----------|
+| 1 | Reduce manual labour in material handling operations |
+| 2 | Increase productivity and efficiency of box movement |
+| 3 | Ensure accurate picking and placing of cubical boxes |
+| 4 | Prevent damage to materials during transportation |
+| 5 | Maintain smooth and continuous workflow in the system |
+
+## Problem Definition - Version 1
+
+To design and develop a material handling system that reduces manual labour, increases productivity, ensures accurate picking and placing of cubical boxes, prevents material damage during handling, and maintains a smooth and continuous workflow.
+
+## Identify Constraints
+
+| SL NO. | Constraints |
+|--------|------------|
+| 1 | Machine size limited to 1.5–2 cubic feet |
+| 2 | Total cost limited to ₹5000–₹6000 |
+| 3 | Project completion within 3 months |
+| 4 | System designed as non-portable |
+| 5 | Operates on DC power with battery backup |
+| 6 | Uses belt-drive mechanism for motion |
+| 7 | Robotic arm rotation limited to 360° |
+
+## Problem Definition - Version 2
+
+To design and develop a material handling system that reduces manual labour, increases productivity, ensures accurate picking and placing of cubical boxes, prevents material damage during handling, and maintains a smooth and continuous workflow, within the constraints of machine size (1.5–2 cubic feet), total cost (₹5000–₹6000), project completion (3 months), non-portable design, DC power operation with battery backup, and a belt-driven mechanism with 360° robotic arm rotation.
+
+## Establish Functions
+
+| SL NO. | Functions |
+|--------|-----------|
+| 1 | Pick the cubical box using a gripper |
+| 2 | Transport the box using a belt-driven conveyor |
+| 3 | Rotate the robotic arm up to 360° for positioning |
+| 4 | Place the box accurately at the required location |
+| 5 | Control and monitor the system using sensors and a microcontroller |
+
+## Problem Definition - Version 3 (Final)
+
+To design and develop a material handling system that reduces manual labour, increases productivity, ensures accurate picking and placing of cubical boxes, prevents material damage during handling, and maintains a smooth and continuous workflow.
+
+The system should operate within the constraints of machine size (1.5–2 cubic feet), total cost (₹5000–₹6000), project completion within 3 months, non-portable design, DC power operation with battery backup, and a belt-driven mechanism with 360° robotic arm rotation.
+
+The machine should automatically move cubical boxes from one location to another with accurate picking and placing. It should reduce manual labour, improve productivity, ensure smooth workflow, and prevent material damage while operating within the given size, cost, and time constraints.
