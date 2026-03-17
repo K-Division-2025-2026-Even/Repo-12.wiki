@@ -14,9 +14,40 @@
   
 
 
-5.1 Justification For Score
+# Task 3: Justification for the Scores Given
 
-<img width="1324" height="714" alt="Screenshot 2026-03-16 232034" src="https://github.com/user-attachments/assets/10feabf3-e4b6-4e37-9439-8befd2d8affa" />
+
+| Design No. | Objective | Score Allocated | Justification for the Score |
+| :--- | :--- | :--- | :--- |
+| **1** | Safely | 8 | Reference design used for comparison; safety level considered baseline. |
+| | Easy of use | 8 | Baseline design; usability requirements average compared with other alternatives. |
+| | Portability | 0 | Standard fixed conveyor setup with no additional portability advantage. |
+| | Use of standard | 8 | Uses common components similar to reference design. |
+| | Cost | 8 | Considered base cost for comparison with other designs. |
+| --- | --- | --- | --- |
+| **2** | Safely | 9 | Includes proximity sensors and overhead protection improving operator safety. |
+| | Easy of use | 7 | Robotic arm automation reduces manual intervention and simplifies operation. |
+| | Portability | 5 | Robotic arm and roller conveyor increase size and reduce portability. |
+| | Use of standard | 8 | Uses widely available motors, sensors and microcontroller components. |
+| | Cost | -5 | Robotic arm and advanced components increase overall system cost. |
+| --- | --- | --- | --- |
+| **3** | Safely | 8 | Safety guard and limit monitoring improve protection during operation. |
+| | Easy of use | 8 | Relay logic system provides similar usability compared with reference design. |
+| | Portability | 0 | Conveyor structure similar to baseline design with no portability improvement. |
+| | Use of standard | 8 | Uses typical mechanical and electrical components similar to baseline. |
+| | Cost | 5 | Simple relay logic and components reduce system cost. |
+| --- | --- | --- | --- |
+| **4** | Safely | 7 | Safety level comparable to reference design with basic protective features. |
+| | Easy of use | 7 | Manual switch controller makes operation simple and easy. |
+| | Portability | 10 | AGV platform allows movement of system between locations. |
+| | Use of standard | 7 | AGV components less common in small systems. |
+| | Cost | -5 | AGV system increase system cost. |
+| --- | --- | --- | --- |
+| **5** | Safely | 9 | Emergency stop and sensor monitoring improve operational safety. |
+| | Easy of use | 7 | Robotic arm automation simplifies loading and unloading operations. |
+| | Portability | 0 | Hydraulic power pack and Robotic arm increase cost. |
+| | Use of standard | 8 | Uses common motors, sensors and controller components. |
+| | Cost | 8 | Standard components keep overall cost moderate. |
 
 
 
