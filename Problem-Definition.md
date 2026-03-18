@@ -1,5 +1,9 @@
 NEED STATEMENT - MATERIAL HANDLING MACHINE
-## Problem Definition
+<h2 align="center">Material Handling System</h2>
+
+<p align="center">
+  The Material Handling System is an automated solution designed to efficiently transport, sort, and manage materials within industrial and manufacturing environments. Integrating conveyors, robotic arms, sensors, and intelligent control units, it ensures smooth workflow, reduced manual effort, and improved operational safety. The system optimizes space utilization and minimizes material loss through realtime monitoring and precise movement control. This solution enhances productivity, reduces downtime, and supports scalable automation for modern industries seeking efficient and reliable logistics management.
+</p>
 
 | Sl. No | Questions | Answer | Objective / Function / Constraint |
 |--------|----------|--------|----------------------------------|
