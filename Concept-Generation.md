@@ -25,19 +25,12 @@
 ![WhatsApp Image 2026-03-17 at 10 45 09 PM](https://github.com/user-attachments/assets/6c310244-3424-4751-a5f6-1d09b3874a83)
 
 
-## 2.3 Sub System Identified
 
-| SL NO. | Sub System | Description |
-|--------|------------|-------------|
-| 1 | Material Handling Unit | Handles gripping and holding of materials using gripper/robotic arm |
-| 2 | Transport Unit | Moves materials from one place to another using conveyor or mechanism |
-| 3 | Control / Monitoring Unit | Controls and monitors system using sensors, microcontroller, or PLC |
-
-2.4 Establishing Means-Morphological Chart
+2.3 Establishing Means-Morphological Chart
 <img width="1658" height="586" alt="Screenshot 2026-03-13 002449" src="https://github.com/user-attachments/assets/f4346e57-cbc0-4012-8e72-a492c016c7ae" />
 <img width="1634" height="397" alt="Screenshot 2026-03-18 084139" src="https://github.com/user-attachments/assets/5c6ea45b-2370-43a0-bc63-a4f804982a31" />
 
-2.5 Concept Generation
+2.4 Concept Generation
 ---
 <h2 align="center">Concept Design - Material Handling System</h2>
 
@@ -136,17 +129,17 @@
 
 
 
-2.5.1 Concept 1
+2.4.1 Concept 1
 ![WhatsApp Image 2026-03-12 at 10 33 38 PM](https://github.com/user-attachments/assets/0ce9f43e-4909-4c1e-b151-be4667c11e64)
 
-2.5.2 Concept 2
+2.4.2 Concept 2
 ![WhatsApp Image 2026-03-13 at 12 28 50 AM](https://github.com/user-attachments/assets/3b642410-8ead-4491-9fb3-1deeb6736014)
 
-2.5.3 Concept 3
+2.4.3 Concept 3
 ![WhatsApp Image 2026-03-12 at 11 00 08 PM](https://github.com/user-attachments/assets/79cbdac0-f93b-4a64-a356-9868d8e55ab8)
 
-2.5.4 Concept 4
+2.4.4 Concept 4
 ![WhatsApp Image 2026-03-17 at 9 08 41 AM](https://github.com/user-attachments/assets/f0b195ef-6258-46e6-9f66-701b27ad9dec)
 
-2.5.5 Concept 5
+2.4.5 Concept 5
 ![WhatsApp Image 2026-03-12 at 10 46 18 PM](https://github.com/user-attachments/assets/5086f4b1-681e-4af3-8ca5-bb91f251378c)
