@@ -58,4 +58,101 @@
 
 5.3 Interaction between subsystem
 
+<h2 align="center">Subsystem List & Interaction Details</h2>
+
+<table border="1" cellpadding="8" cellspacing="0" align="center">
+  <tr>
+    <th>SL. No.</th>
+    <th>Subsystem</th>
+    <th colspan="3">Interaction with Subsystems</th>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td>Handle Material</td>
+    <td>Subsystem 1</td>
+    <td>Subsystem 2</td>
+    <td>Subsystem 3</td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Transport Unit</td>
+    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
+    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
+    <td>Spatial: No<br>Data: Yes<br>Material: No</td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Control / Monitoring Unit</td>
+    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
+    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
+    <td>Spatial: No<br>Data: Yes<br>Material: No</td>
+  </tr>
+</table>
+
+<br>
+
+<h3 align="center">Detailed Interaction</h3>
+
+<table border="1" cellpadding="8" cellspacing="0" align="center">
+  <tr>
+    <th>Subsystem</th>
+    <th>Interacts With</th>
+    <th>Spatial</th>
+    <th>Data</th>
+    <th>Material</th>
+  </tr>
+
+  <tr>
+    <td>Subsystem 1</td>
+    <td>Subsystem 2</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+  </tr>
+
+  <tr>
+    <td>Subsystem 1</td>
+    <td>Subsystem 3</td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+
+  <tr>
+    <td>Subsystem 2</td>
+    <td>Subsystem 1</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+  </tr>
+
+  <tr>
+    <td>Subsystem 2</td>
+    <td>Subsystem 3</td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+
+  <tr>
+    <td>Subsystem 3</td>
+    <td>Subsystem 1</td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+
+  <tr>
+    <td>Subsystem 3</td>
+    <td>Subsystem 2</td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+
+</table>
+
 <img width="1203" height="594" alt="Screenshot 2026-03-16 232108" src="https://github.com/user-attachments/assets/4efe8656-9655-43d3-9f34-8c178fc36b04" />
