@@ -56,103 +56,56 @@
 ![WhatsApp Image 2026-03-17 at 10 48 32 PM](https://github.com/user-attachments/assets/baec8834-c785-4568-b2f3-695d91005e1d)
 
 
-5.3 Interaction between subsystem
+ Sub System Identified
 
-<h2 align="center">Subsystem List & Interaction Details</h2>
+| SL NO. | Sub System | Description |
+|--------|------------|-------------|
+| 1 | Material Handling Unit | Handles gripping and holding of materials using gripper/robotic arm |
+| 2 | Transport Unit | Moves materials from one place to another using conveyor or mechanism |
+| 3 | Control / Monitoring Unit | Controls and monitors system using sensors, microcontroller, or PLC |
 
-<table border="1" cellpadding="8" cellspacing="0" align="center">
-  <tr>
-    <th>SL. No.</th>
-    <th>Subsystem</th>
-    <th colspan="3">Interaction with Subsystems</th>
-  </tr>
-
-  <tr>
-    <td>1</td>
-    <td>Handle Material</td>
-    <td>Subsystem 1</td>
-    <td>Subsystem 2</td>
-    <td>Subsystem 3</td>
-  </tr>
-
-  <tr>
-    <td>2</td>
-    <td>Transport Unit</td>
-    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
-    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
-    <td>Spatial: No<br>Data: Yes<br>Material: No</td>
-  </tr>
-
-  <tr>
-    <td>3</td>
-    <td>Control / Monitoring Unit</td>
-    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
-    <td>Spatial: Yes<br>Data: Yes<br>Material: Yes</td>
-    <td>Spatial: No<br>Data: Yes<br>Material: No</td>
-  </tr>
-</table>
-
-<br>
-
-<h3 align="center">Detailed Interaction</h3>
+<h2 align="center">Activity 3: Interaction Details</h2>
 
 <table border="1" cellpadding="8" cellspacing="0" align="center">
   <tr>
-    <th>Subsystem</th>
-    <th>Interacts With</th>
-    <th>Spatial</th>
-    <th>Data</th>
-    <th>Material</th>
+    <th rowspan="2">Subsystem</th>
+    <th colspan="3">Interaction With</th>
+  </tr>
+  <tr>
+    <th>Subsystem 1</th>
+    <th>Subsystem 2</th>
+    <th>Subsystem 3</th>
   </tr>
 
+  <!-- Subsystem 1 -->
   <tr>
-    <td>Subsystem 1</td>
-    <td>Subsystem 2</td>
-    <td>Yes</td>
-    <td>Yes</td>
-    <td>Yes</td>
+    <td rowspan="3"><b>Subsystem 1</b></td>
+    <td>—</td>
+    <td>Yes (Spatial, Data, Material)</td>
+    <td>No (Spatial, Material)<br>Yes (Data)</td>
   </tr>
+  <tr></tr>
+  <tr></tr>
 
+  <!-- Subsystem 2 -->
   <tr>
-    <td>Subsystem 1</td>
-    <td>Subsystem 3</td>
-    <td>No</td>
-    <td>Yes</td>
-    <td>No</td>
+    <td rowspan="3"><b>Subsystem 2</b></td>
+    <td>Yes (Spatial, Data, Material)</td>
+    <td>—</td>
+    <td>No (Spatial, Material)<br>Yes (Data)</td>
   </tr>
+  <tr></tr>
+  <tr></tr>
 
+  <!-- Subsystem 3 -->
   <tr>
-    <td>Subsystem 2</td>
-    <td>Subsystem 1</td>
-    <td>Yes</td>
-    <td>Yes</td>
-    <td>Yes</td>
+    <td rowspan="3"><b>Subsystem 3</b></td>
+    <td>No (Spatial, Material)<br>Yes (Data)</td>
+    <td>No (Spatial, Material)<br>Yes (Data)</td>
+    <td>—</td>
   </tr>
-
-  <tr>
-    <td>Subsystem 2</td>
-    <td>Subsystem 3</td>
-    <td>No</td>
-    <td>Yes</td>
-    <td>No</td>
-  </tr>
-
-  <tr>
-    <td>Subsystem 3</td>
-    <td>Subsystem 1</td>
-    <td>No</td>
-    <td>Yes</td>
-    <td>No</td>
-  </tr>
-
-  <tr>
-    <td>Subsystem 3</td>
-    <td>Subsystem 2</td>
-    <td>No</td>
-    <td>Yes</td>
-    <td>No</td>
-  </tr>
+  <tr></tr>
+  <tr></tr>
 
 </table>
-
 <img width="1203" height="594" alt="Screenshot 2026-03-16 232108" src="https://github.com/user-attachments/assets/4efe8656-9655-43d3-9f34-8c178fc36b04" />
