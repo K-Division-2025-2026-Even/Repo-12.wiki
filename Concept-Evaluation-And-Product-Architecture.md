@@ -56,56 +56,5 @@
 ![WhatsApp Image 2026-03-17 at 10 48 32 PM](https://github.com/user-attachments/assets/baec8834-c785-4568-b2f3-695d91005e1d)
 
 
- Sub System Identified
 
-| SL NO. | Sub System | Description |
-|--------|------------|-------------|
-| 1 | Material Handling Unit | Handles gripping and holding of materials using gripper/robotic arm |
-| 2 | Transport Unit | Moves materials from one place to another using conveyor or mechanism |
-| 3 | Control / Monitoring Unit | Controls and monitors system using sensors, microcontroller, or PLC |
-
-<h2 align="center">Activity 3: Interaction Details</h2>
-
-<table border="1" cellpadding="8" cellspacing="0" align="center">
-  <tr>
-    <th rowspan="2">Subsystem</th>
-    <th colspan="3">Interaction With</th>
-  </tr>
-  <tr>
-    <th>Subsystem 1</th>
-    <th>Subsystem 2</th>
-    <th>Subsystem 3</th>
-  </tr>
-
-  <!-- Subsystem 1 -->
-  <tr>
-    <td rowspan="3"><b>Subsystem 1</b></td>
-    <td>—</td>
-    <td>Yes (Spatial, Data, Material)</td>
-    <td>No (Spatial, Material)<br>Yes (Data)</td>
-  </tr>
-  <tr></tr>
-  <tr></tr>
-
-  <!-- Subsystem 2 -->
-  <tr>
-    <td rowspan="3"><b>Subsystem 2</b></td>
-    <td>Yes (Spatial, Data, Material)</td>
-    <td>—</td>
-    <td>No (Spatial, Material)<br>Yes (Data)</td>
-  </tr>
-  <tr></tr>
-  <tr></tr>
-
-  <!-- Subsystem 3 -->
-  <tr>
-    <td rowspan="3"><b>Subsystem 3</b></td>
-    <td>No (Spatial, Material)<br>Yes (Data)</td>
-    <td>No (Spatial, Material)<br>Yes (Data)</td>
-    <td>—</td>
-  </tr>
-  <tr></tr>
-  <tr></tr>
-
-</table>
 <img width="1203" height="594" alt="Screenshot 2026-03-16 232108" src="https://github.com/user-attachments/assets/4efe8656-9655-43d3-9f34-8c178fc36b04" />
