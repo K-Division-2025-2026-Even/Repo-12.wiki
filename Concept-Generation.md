@@ -35,7 +35,7 @@
 
 2.4 Establishing Means-Morphological Chart
 <img width="1658" height="586" alt="Screenshot 2026-03-13 002449" src="https://github.com/user-attachments/assets/f4346e57-cbc0-4012-8e72-a492c016c7ae" />
-<img width="1658" height="265" alt="Screenshot 2026-03-13 002522" src="https://github.com/user-attachments/assets/dfaf703b-fa50-4246-8c16-eb8062c1c4be" />
+<img width="1634" height="397" alt="Screenshot 2026-03-18 084139" src="https://github.com/user-attachments/assets/5c6ea45b-2370-43a0-bc63-a4f804982a31" />
 
 2.5 Concept Generation
 ---
