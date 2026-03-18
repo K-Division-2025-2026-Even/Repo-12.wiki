@@ -39,7 +39,100 @@
 
 2.5 Concept Generation
 ---
-<img width="1830" height="260" alt="Screenshot 2026-03-16 231002" src="https://github.com/user-attachments/assets/41892942-5d6e-4fdf-9b73-ad49af54197e" />
+<h2 align="center">Concept Design - Material Handling System</h2>
+
+<table border="1" cellpadding="8" cellspacing="0" align="center">
+  <tr>
+    <th>Serial No.</th>
+    <th>Subfunctions</th>
+    <th>Concept 1</th>
+    <th>Concept 2</th>
+    <th>Concept 3</th>
+    <th>Concept 4</th>
+    <th>Concept 5</th>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td>Transportation</td>
+    <td>Belt Conveyor</td>
+    <td>Roller Conveyor</td>
+    <td>Chain Conveyor</td>
+    <td>Automated Guided Vehicle</td>
+    <td>Belt Conveyor</td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Loading</td>
+    <td>Fork Lift</td>
+    <td>Robotic Arm</td>
+    <td>Pneumatic Pusher</td>
+    <td>Robotic Arm</td>
+    <td>Robotic Arm</td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Power Supply</td>
+    <td>AC Motor</td>
+    <td>DC Geared Motor</td>
+    <td>Battery System</td>
+    <td>Battery System</td>
+    <td>Hydraulic Power Pack</td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td>Control System</td>
+    <td>PLC</td>
+    <td>Microcontroller</td>
+    <td>Relay Logic</td>
+    <td>Manual Switch + Controller</td>
+    <td>Microcontroller</td>
+  </tr>
+
+  <tr>
+    <td>5</td>
+    <td>Monitoring</td>
+    <td>IR Sensor</td>
+    <td>Proximity Sensor</td>
+    <td>Load Cell</td>
+    <td>IR Sensor</td>
+    <td>Limit Switch</td>
+  </tr>
+
+  <tr>
+    <td>6</td>
+    <td>Safety</td>
+    <td>Emergency Stop</td>
+    <td>Overload Protection</td>
+    <td>Safety Guard</td>
+    <td>Alarm System</td>
+    <td>Emergency Stop</td>
+  </tr>
+
+  <tr>
+    <td>7</td>
+    <td>Speed Control</td>
+    <td>VFD</td>
+    <td>DC Motor Speed Control</td>
+    <td>Stepper Motor Controller</td>
+    <td>PWM Control</td>
+    <td>PWM Control</td>
+  </tr>
+
+  <tr>
+    <td>8</td>
+    <td>Drive Mechanism</td>
+    <td>Electric Motor</td>
+    <td>Chain Drive</td>
+    <td>Gear Drive</td>
+    <td>DC Geared Motor</td>
+    <td>Gear Drive</td>
+  </tr>
+
+</table>
 
 
 
