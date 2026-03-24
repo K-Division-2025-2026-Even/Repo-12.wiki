@@ -50,10 +50,8 @@
 | | Cost | 8 | Standard components keep overall cost moderate. |
 
 
-
-5.2 Function Clustering
-
-![WhatsApp Image 2026-03-24 at 9 18 27 AM](https://github.com/user-attachments/assets/5b94fa65-8946-4e65-90b4-4f52756911f4)
+Function clustering
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/b499ef5f-80c8-49a6-85ff-2fc713cd57c3" />
 
 
 
