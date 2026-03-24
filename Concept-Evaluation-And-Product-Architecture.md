@@ -51,8 +51,6 @@
 
 
 Function clustering
-<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/b499ef5f-80c8-49a6-85ff-2fc713cd57c3" />
-
-
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/ce19c5f8-444c-4e37-8ec0-8902f04b0fd4" />
 
 <img width="1203" height="594" alt="Screenshot 2026-03-16 232108" src="https://github.com/user-attachments/assets/4efe8656-9655-43d3-9f34-8c178fc36b04" />
