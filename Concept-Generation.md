@@ -108,7 +108,7 @@
 
 
   <tr>
-    <td>8</td>
+    <td>7</td>
     <td>Drive Mechanism</td>
     <td>Electric Motor</td>
     <td>Chain Drive</td>
