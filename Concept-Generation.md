@@ -28,13 +28,13 @@
 
 2.3 Establishing Means-Morphological Chart
 <img width="1658" height="586" alt="Screenshot 2026-03-13 002449" src="https://github.com/user-attachments/assets/f4346e57-cbc0-4012-8e72-a492c016c7ae" />
-<img width="1634" height="397" alt="Screenshot 2026-03-18 084139" src="https://github.com/user-attachments/assets/5c6ea45b-2370-43a0-bc63-a4f804982a31" />
+<img width="1655" height="278" alt="Screenshot 2026-04-28 081930" src="https://github.com/user-attachments/assets/2c1cf268-ebc4-481b-a403-3f83d8d25055" />
 
 2.4 Concept Generation
 ---
 <h2 align="center">Concept Design - Material Handling System</h2>
 
-<table border="1" cellpadding="8" cellspacing="0" align="center">
+<table border="1" cellpadding="7" cellspacing="0" align="center">
   <tr>
     <th>Serial No.</th>
     <th>Subfunctions</th>
@@ -105,15 +105,7 @@
     <td>Emergency Stop</td>
   </tr>
 
-  <tr>
-    <td>7</td>
-    <td>Speed Control</td>
-    <td>VFD</td>
-    <td>DC Motor Speed Control</td>
-    <td>Stepper Motor Controller</td>
-    <td>PWM Control</td>
-    <td>PWM Control</td>
-  </tr>
+
 
   <tr>
     <td>8</td>
