@@ -22,3 +22,7 @@
 <img width="1919" height="918" alt="Screenshot 2026-05-11 235445" src="https://github.com/user-attachments/assets/6d8dd043-c8b5-44cd-8361-b014806d54d8" />
 
 <img width="1919" height="910" alt="Screenshot 2026-05-12 001201" src="https://github.com/user-attachments/assets/92d2a7e2-0cf0-45cc-84f7-9189967564d0" />
+
+# 6.3 FLOW CHART
+
+## System Flow Chart
