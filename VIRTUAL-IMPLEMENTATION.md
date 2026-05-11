@@ -26,3 +26,4 @@
 # 6.3 FLOW CHART
 
 ## System Flow Chart
+<img width="1408" height="768" alt="WhatsApp Image 2026-05-12 at 12 16 15 AM" src="https://github.com/user-attachments/assets/9e518d04-b53e-401f-b156-334ca1aa2bb2" />
