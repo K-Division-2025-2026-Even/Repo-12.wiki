@@ -10,7 +10,6 @@
 | | **TOTAL** | **1.034628** | | **97.121** |
 
 ### 9.2  Embodied energy of our prototype using alternate material 
-# Alternative Materials
 **Total Mass = 1.035 kg, Total Embodied Energy = 28.074 MJ**
 
 | Alternative Material | Mass (kg) | Unit EE (MJ/kg) | Embodied Energy (MJ) |
