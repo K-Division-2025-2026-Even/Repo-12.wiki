@@ -31,5 +31,24 @@
 
 ### 6.5 Bill of material
 
+| Component | Specification | Qty |
+| :--- | :--- | :---: |
+| Acrylic Sheet (Gripper) | 60×60 mm, 6 mm | 2 |
+| Acrylic Sheet (Arm Link) | 130×40 mm, 6 mm | 2 |
+| Acrylic Sheet (Arm Base) | 60×60 mm, 6 mm | 2 |
+| Acrylic Sheet (AGV Chassis) | 290×210 mm, 6 mm | 2 |
+| Foam Board | 250×200×8 mm | 1 |
+| DC Geared Motor | 12V, 60 RPM | 2 |
+| MG995 Servo | High Torque | 3 |
+| SG90 Servo | Micro Servo | 1 |
+| ESP32 | ESP32-WROOM-32 | 1 |
+| 2-Channel Relay | 5V Module | 2 |
+| Battery | 12V Rechargeable | 1 |
+| IR Sensor | Obstacle Detection | 1 |
+| Breadboard | Mini | 1 |
+| Jumper Wires M-M | 20 cm | 10 |
+| Jumper Wires M-F | 20 cm | 10 |
+| Jumper Wires F-F | 20 cm | 10 |
+
 ### 6.6 3D model assembly
 <img width="1914" height="907" alt="Screenshot 2026-06-07 152924" src="https://github.com/user-attachments/assets/2fce169b-ba07-47d0-adb7-5e4a34db98ee" />
