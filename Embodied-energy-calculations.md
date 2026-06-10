@@ -10,7 +10,7 @@
 | | **TOTAL** | **1.034628** | | **97.121** |
 
 ### 9.2  Embodied energy of our prototype using alternate material 
-# Alternative Materials 
+# Alternative Materials
 **Total Mass = 1.035 kg, Total Embodied Energy = 28.074 MJ**
 
 | Alternative Material | Mass (kg) | Unit EE (MJ/kg) | Embodied Energy (MJ) |
@@ -20,3 +20,4 @@
 | Steel Nut & Bolt | 0.11 | 32 | 3.52 |
 | Aluminum Motor Clamp (2) | 0.04 | 155 | 6.2 |
 | Rubber Caster Wheel (2) | 0.12 | 90 | 10.8 |
+| **TOTAL** | **1.035** | | **28.074** |
